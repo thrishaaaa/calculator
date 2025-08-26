@@ -1,0 +1,31 @@
+*{
+    background-color: black;
+    color: aliceblue;
+    align-items: center;
+    
+}
+body{
+    margin-left: 200px;
+    margin-top: 200px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.calculator{
+    border: 2px solid aliceblue;
+    align-items: center;
+    padding: 20px;
+    padding-left: 70px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+button{
+    background-color:orange;
+    margin-bottom: 2px;
+    border-color: orangered;
+    padding: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 50px;
+}
+input{
+    color: antiquewhite;
+}
